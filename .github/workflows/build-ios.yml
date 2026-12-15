@@ -28,16 +28,15 @@ jobs:
             -target Flip7 \
             -configuration Release \
             -sdk iphoneos \
-            -derivedDataPath build \
+            CONFIGURATION_BUILD_DIR="$PWD/build_out" \
             CODE_SIGNING_ALLOWED=NO \
             CODE_SIGNING_REQUIRED=NO \
             CODE_SIGN_IDENTITY="" \
             DEVELOPMENT_TEAM="" \
             build
 
-          APP_PATH=$(find build -name "Flip7.app" -type d | head -n 1)
           mkdir -p ipa_out/Payload
-          cp -R "$APP_PATH" ipa_out/Payload/
+          cp -R "$PWD/build_out/Flip7.app" ipa_out/Payload/
           cd ipa_out
           zip -r "$GITHUB_WORKSPACE/7MOMEN_V2.ipa" Payload
 
