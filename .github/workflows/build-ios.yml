@@ -1,0 +1,48 @@
+name: Build 7MOMEN iOS IPA
+
+on:
+  workflow_dispatch:
+  push:
+    branches: [ main, master ]
+
+jobs:
+  build:
+    runs-on: macos-15
+    steps:
+      - name: Checkout code
+        uses: actions/checkout@v4
+
+      - name: Build Unsigned IPA
+        run: |
+          PROJ_PATH=$(find . -maxdepth 3 -name "Flip7.xcodeproj" | head -n 1)
+          if [ -z "$PROJ_PATH" ]; then
+            echo "Flip7.xcodeproj not found!"
+            exit 1
+          fi
+          PROJ_DIR=$(dirname "$PROJ_PATH")
+          echo "Building from: $PROJ_DIR"
+          cd "$PROJ_DIR"
+
+          xcodebuild \
+            -project Flip7.xcodeproj \
+            -target Flip7 \
+            -configuration Release \
+            -sdk iphoneos \
+            -derivedDataPath build \
+            CODE_SIGNING_ALLOWED=NO \
+            CODE_SIGNING_REQUIRED=NO \
+            CODE_SIGN_IDENTITY="" \
+            DEVELOPMENT_TEAM="" \
+            build
+
+          APP_PATH=$(find build -name "Flip7.app" -type d | head -n 1)
+          mkdir -p ipa_out/Payload
+          cp -R "$APP_PATH" ipa_out/Payload/
+          cd ipa_out
+          zip -r "$GITHUB_WORKSPACE/7MOMEN_V2.ipa" Payload
+
+      - name: Upload 7MOMEN_V2.ipa
+        uses: actions/upload-artifact@v4
+        with:
+          name: 7MOMEN_V2_IPA
+          path: 7MOMEN_V2.ipa
