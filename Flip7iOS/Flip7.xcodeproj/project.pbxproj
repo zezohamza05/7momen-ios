@@ -1,0 +1,226 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {
+	};
+	objectVersion = 56;
+	objects = {
+
+/* Begin PBXBuildFile section */
+		110000010000000000000001 /* Flip7App.swift in Sources */ = {isa = PBXBuildFile; fileRef = 220000010000000000000001 /* Flip7App.swift */; };
+		110000020000000000000001 /* ContentView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 220000020000000000000001 /* ContentView.swift */; };
+		110000030000000000000001 /* Flip7Server.swift in Sources */ = {isa = PBXBuildFile; fileRef = 220000030000000000000001 /* Flip7Server.swift */; };
+		110000040000000000000001 /* Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = 220000040000000000000001 /* Assets.xcassets */; };
+		110000050000000000000001 /* WebAssets in Resources */ = {isa = PBXBuildFile; fileRef = 220000050000000000000001 /* WebAssets */; };
+/* End PBXBuildFile section */
+
+/* Begin PBXFileReference section */
+		220000000000000000000001 /* Flip7.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = Flip7.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		220000010000000000000001 /* Flip7App.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Flip7App.swift; sourceTree = "<group>"; };
+		220000020000000000000001 /* ContentView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ContentView.swift; sourceTree = "<group>"; };
+		220000030000000000000001 /* Flip7Server.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Flip7Server.swift; sourceTree = "<group>"; };
+		220000040000000000000001 /* Assets.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = Assets.xcassets; sourceTree = "<group>"; };
+		220000050000000000000001 /* WebAssets */ = {isa = PBXFileReference; lastKnownFileType = folder; path = WebAssets; sourceTree = "<group>"; };
+		220000060000000000000001 /* Info.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist.xml; path = Info.plist; sourceTree = "<group>"; };
+/* End PBXFileReference section */
+
+/* Begin PBXFrameworksBuildPhase section */
+		330000010000000000000001 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXFrameworksBuildPhase section */
+
+/* Begin PBXGroup section */
+		440000000000000000000001 = {
+			isa = PBXGroup;
+			children = (
+				440000010000000000000001 /* Flip7 */,
+				440000020000000000000001 /* Products */,
+			);
+			sourceTree = "<group>";
+		};
+		440000010000000000000001 /* Flip7 */ = {
+			isa = PBXGroup;
+			children = (
+				220000010000000000000001 /* Flip7App.swift */,
+				220000020000000000000001 /* ContentView.swift */,
+				220000030000000000000001 /* Flip7Server.swift */,
+				220000040000000000000001 /* Assets.xcassets */,
+				220000050000000000000001 /* WebAssets */,
+				220000060000000000000001 /* Info.plist */,
+			);
+			path = Flip7;
+			sourceTree = "<group>";
+		};
+		440000020000000000000001 /* Products */ = {
+			isa = PBXGroup;
+			children = (
+				220000000000000000000001 /* Flip7.app */,
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+/* End PBXGroup section */
+
+/* Begin PBXNativeTarget section */
+		550000010000000000000001 /* Flip7 */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 770000020000000000000001 /* Build configuration list for PBXNativeTarget "Flip7" */;
+			buildPhases = (
+				660000010000000000000001 /* Sources */,
+				330000010000000000000001 /* Frameworks */,
+				660000020000000000000001 /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			name = Flip7;
+			productName = Flip7;
+			productReference = 220000000000000000000001 /* Flip7.app */;
+			productType = "com.apple.product-type.application";
+		};
+/* End PBXNativeTarget section */
+
+/* Begin PBXProject section */
+		880000010000000000000001 /* Project object */ = {
+			isa = PBXProject;
+			attributes = {
+				BuildIndependentTargetsInParallel = 1;
+				LastSwiftUpdateCheck = 1500;
+				LastUpgradeCheck = 1500;
+			};
+			buildConfigurationList = 770000010000000000000001 /* Build configuration list for PBXProject "Flip7" */;
+			compatibilityVersion = "Xcode 14.0";
+			developmentRegion = ar;
+			hasScannedForEncodings = 0;
+			knownRegions = (
+				en,
+				ar,
+				Base,
+			);
+			mainGroup = 440000000000000000000001;
+			productRefGroup = 440000020000000000000001 /* Products */;
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (
+				550000010000000000000001 /* Flip7 */,
+			);
+		};
+/* End PBXProject section */
+
+/* Begin PBXResourcesBuildPhase section */
+		660000020000000000000001 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				110000040000000000000001 /* Assets.xcassets in Resources */,
+				110000050000000000000001 /* WebAssets in Resources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXResourcesBuildPhase section */
+
+/* Begin PBXSourcesBuildPhase section */
+		660000010000000000000001 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				110000010000000000000001 /* Flip7App.swift in Sources */,
+				110000020000000000000001 /* ContentView.swift in Sources */,
+				110000030000000000000001 /* Flip7Server.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXSourcesBuildPhase section */
+
+/* Begin XCBuildConfiguration section */
+		990000010000000000000001 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 15.0;
+				SDKROOT = iphoneos;
+				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+				SWIFT_VERSION = 5.0;
+			};
+			name = Debug;
+		};
+		990000020000000000000001 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 15.0;
+				SDKROOT = iphoneos;
+				SWIFT_OPTIMIZATION_LEVEL = "-O";
+				SWIFT_VERSION = 5.0;
+			};
+			name = Release;
+		};
+		990000030000000000000001 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 2;
+				GENERATE_INFOPLIST_FILE = NO;
+				INFOPLIST_FILE = Flip7/Info.plist;
+				IPHONEOS_DEPLOYMENT_TARGET = 15.0;
+				MARKETING_VERSION = 2.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.hisham.flip7game;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Debug;
+		};
+		990000040000000000000001 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 2;
+				GENERATE_INFOPLIST_FILE = NO;
+				INFOPLIST_FILE = Flip7/Info.plist;
+				IPHONEOS_DEPLOYMENT_TARGET = 15.0;
+				MARKETING_VERSION = 2.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.hisham.flip7game;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Release;
+		};
+/* End XCBuildConfiguration section */
+
+/* Begin XCConfigurationList section */
+		770000010000000000000001 /* Build configuration list for PBXProject "Flip7" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				990000010000000000000001 /* Debug */,
+				990000020000000000000001 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		770000020000000000000001 /* Build configuration list for PBXNativeTarget "Flip7" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				990000030000000000000001 /* Debug */,
+				990000040000000000000001 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+/* End XCConfigurationList section */
+	};
+	rootObject = 880000010000000000000001 /* Project object */;
+}
